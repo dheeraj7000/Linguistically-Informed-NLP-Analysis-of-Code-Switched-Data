@@ -1,0 +1,16 @@
+{
+  "total_sentences": 8,
+  "total_tokens": 51,
+  "avg_switches": 2.625,
+  "language_distribution": {
+    "en": 35,
+    "es": 16
+  },
+  "top_pos_tags": {
+    "NOUN": 17,
+    "PRON": 9,
+    "VERB": 8,
+    "DET": 4,
+    "AUX": 4
+  }
+}
